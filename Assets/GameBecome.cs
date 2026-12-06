@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using DG.Tweening;
 
 
 public class GameBecome : MonoBehaviour
@@ -34,6 +35,12 @@ public class GameBecome : MonoBehaviour
     {
         Transform myTransform = transform;
         transform.MoveTo(myTransform.position.x, myTransform.position.y+number, speet);
+    }
+
+    public void StopMoving()
+    {
+        transform.DOKill();
+        become = false;
     }
 
 }
